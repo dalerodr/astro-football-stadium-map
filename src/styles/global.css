@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #10b981; /* Example personalization */
+  --font-display: "Inter", sans-serif;
+}
+
+/* Custom Utilities if needed */

@@ -1,0 +1,97 @@
+---
+import "../styles/global.css";
+import { Menu, X } from 'lucide-react';
+
+interface Props {
+	title?: string;
+}
+
+const { title = "Football" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body class="bg-stone-50 text-stone-900 font-sans antialiased">
+		<nav class="fixed top-0 left-0 right-0 z-50 px-6 py-4 bg-red-700 text-white shadow-md border-b-4 border-white">
+            <div class="flex items-center justify-between">
+                {/* Brand Title */}
+                <a href="/" class="text-xl font-black tracking-tighter uppercase italic hover:text-blue-200 transition-colors relative z-50">
+                    🌎 Football Adventures
+                </a>
+
+                {/* Desktop Navigation (Hidden on Mobile) */}
+                <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 gap-6 text-sm font-bold uppercase tracking-wider">
+                    <a href="/" class="hover:text-blue-200 transition-colors flex items-center gap-2">
+                        <span>⚽</span> <span>Football Wall</span>
+                    </a>
+                    <a href="/map" class="hover:text-blue-200 transition-colors flex items-center gap-2">
+                        <span>🏟️</span> <span>Stadium Map</span>
+                    </a>
+                </div>
+
+                {/* Mobile Menu Button (Visible on Mobile) */}
+                <button id="mobile-menu-btn" class="md:hidden text-white hover:text-blue-200 transition-colors relative z-50">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                </button>
+            </div>
+
+            {/* Mobile Dropdown Menu (Partial Screen) */}
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 bg-red-700 z-40 flex flex-col p-6 shadow-xl border-b-4 border-white gap-4 opacity-0 transition-all duration-300 transform -translate-y-2">
+                <a href="/" class="hover:text-blue-200 transition-colors flex items-center gap-3 mobile-link text-lg font-bold uppercase tracking-wider">
+                    <span>⚽</span> <span>Football Wall</span>
+                </a>
+                <a href="/map" class="hover:text-blue-200 transition-colors flex items-center gap-3 mobile-link text-lg font-bold uppercase tracking-wider">
+                    <span>🏟️</span> <span>Stadium Map</span>
+                </a>
+            </div>
+		</nav>
+
+		<main class="pt-20 min-h-screen">
+			<slot />
+		</main>
+
+        <script>
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const links = document.querySelectorAll('.mobile-link');
+            let isOpen = false;
+
+            if (btn && menu) {
+                btn.addEventListener('click', () => {
+                    isOpen = !isOpen;
+                    if (isOpen) {
+                        menu.classList.remove('hidden');
+                        setTimeout(() => {
+                            menu.classList.remove('opacity-0', '-translate-y-2');
+                            menu.classList.add('opacity-100', 'translate-y-0');
+                        }, 10);
+                    } else {
+                        menu.classList.remove('opacity-100', 'translate-y-0');
+                        menu.classList.add('opacity-0', '-translate-y-2');
+                        setTimeout(() => {
+                            menu.classList.add('hidden');
+                        }, 300);
+                    }
+                });
+
+                // Close menu when clicking a link
+                links.forEach(link => {
+                    link.addEventListener('click', () => {
+                        isOpen = false;
+                        menu.classList.remove('opacity-100', 'translate-y-0');
+                        menu.classList.add('opacity-0', '-translate-y-2');
+                        setTimeout(() => {
+                            menu.classList.add('hidden');
+                        }, 300);
+                    });
+                });
+            }
+        </script>
+	</body>
+</html>

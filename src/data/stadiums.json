@@ -1,0 +1,176 @@
+[
+    {
+        "id": "metropolitano",
+        "name": "Cívitas Metropolitano",
+        "city": "Madrid",
+        "country": "Spain",
+        "coordinates": {
+            "lat": 40.4361,
+            "lng": -3.5995
+        },
+        "images": [
+            "/Stadiums/Atleti - Metropolitano.webp",
+            "/Stadiums/Atleti - Metropolitano 2.webp"
+        ],
+        "description": "Home of Atlético de Madrid."
+    },
+    {
+        "id": "vicente-calderon",
+        "name": "Vicente Calderón",
+        "city": "Madrid",
+        "country": "Spain",
+        "coordinates": {
+            "lat": 40.4017,
+            "lng": -3.7206
+        },
+        "images": [
+            "/Stadiums/Atleti - Vicente Calderón.webp",
+            "/Stadiums/Atleti - Vicente Calderón 2.webp"
+        ],
+        "description": "Former home of Atlético de Madrid."
+    },
+    {
+        "id": "da-luz",
+        "name": "Estádio da Luz",
+        "city": "Lisbon",
+        "country": "Portugal",
+        "coordinates": {
+            "lat": 38.7527,
+            "lng": -9.1847
+        },
+        "images": [
+            "/Stadiums/Benfica - Estadio Da Luz 1.webp",
+            "/Stadiums/Benfica - Estadio Da Luz 2.webp",
+            "/Stadiums/Benfica - Estadio Da Luz 3.webp"
+        ],
+        "description": "Home of S.L. Benfica."
+    },
+    {
+        "id": "braga",
+        "name": "Estádio Municipal de Braga",
+        "city": "Braga",
+        "country": "Portugal",
+        "coordinates": {
+            "lat": 41.5614,
+            "lng": -8.4297
+        },
+        "images": [
+            "/Stadiums/Braga - Estadio Municipal de Braga.webp"
+        ],
+        "description": "The Quarry, carved into the rock."
+    },
+    {
+        "id": "parc-des-princes",
+        "name": "Parc des Princes",
+        "city": "Paris",
+        "country": "France",
+        "coordinates": {
+            "lat": 48.8414,
+            "lng": 2.2530
+        },
+        "images": [
+            "/Stadiums/PSG - Parc des Princes.webp"
+        ],
+        "description": "Home of Paris Saint-Germain."
+    },
+    {
+        "id": "san-siro",
+        "name": "San Siro / Giuseppe Meazza",
+        "city": "Milan",
+        "country": "Italy",
+        "coordinates": {
+            "lat": 45.4781,
+            "lng": 9.1239
+        },
+        "images": [
+            "/Stadiums/Inter de Milán - Giuseppe Meazza 1.webp",
+            "/Stadiums/Inter de Milán - Giuseppe Meazza 2.webp",
+            "/Stadiums/Inter de Milán - Giuseppe Meazza 3.webp"
+        ],
+        "description": "Home of AC Milan and Inter Milan."
+    },
+    {
+        "id": "colina-san-vigilio-bergamo",
+        "name": "Colina San Vigilio",
+        "city": "Bergamo",
+        "country": "Italy",
+        "coordinates": {
+            "lat": 45.7206,
+            "lng": 9.6658
+        },
+        "images": [
+            "/Stadiums/Bérgamo - Amateur Stadium.webp"
+        ],
+        "description": "Panoramic hilltop soccer field."
+    },
+    {
+        "id": "olimpico-roma",
+        "name": "Stadio Olimpico",
+        "city": "Rome",
+        "country": "Italy",
+        "coordinates": {
+            "lat": 41.9341,
+            "lng": 12.4547
+        },
+        "images": [
+            "/Stadiums/Roma - Estadio Olímpico.webp"
+        ],
+        "description": "Home of AS Roma and Lazio."
+    },
+    {
+        "id": "johan-cruyff",
+        "name": "Johan Cruyff Arena",
+        "city": "Amsterdam",
+        "country": "Netherlands",
+        "coordinates": {
+            "lat": 52.3144,
+            "lng": 4.9419
+        },
+        "images": [
+            "/Stadiums/Ajax - Johan Cruyff Stadium.webp"
+        ],
+        "description": "Home of AFC Ajax."
+    },
+    {
+        "id": "emirates",
+        "name": "Emirates Stadium",
+        "city": "London",
+        "country": "United Kingdom",
+        "coordinates": {
+            "lat": 51.5549,
+            "lng": -0.1084
+        },
+        "images": [
+            "/Stadiums/Arsenal - Emirates Satdium.webp"
+        ],
+        "description": "Home of Arsenal FC."
+    },
+    {
+        "id": "el-sadar",
+        "name": "El Sadar",
+        "city": "Pamplona",
+        "country": "Spain",
+        "coordinates": {
+            "lat": 42.7967,
+            "lng": -1.6371
+        },
+        "images": [
+            "/Stadiums/Osasuna - El Sadar.webp"
+        ],
+        "description": "Home of CA Osasuna. Known for its atmosphere."
+    },
+    {
+        "id": "el-sardinero",
+        "name": "Campos de Sport de El Sardinero",
+        "city": "Santander",
+        "country": "Spain",
+        "coordinates": {
+            "lat": 43.4764,
+            "lng": -3.7933
+        },
+        "images": [
+            "/Stadiums/Racing de Santander - El Sardinero.webp"
+        ],
+        "description": "Home of Racing de Santander."
+    }
+]
